@@ -1,0 +1,79 @@
+/* src/app.css */
+@import 'tailwindcss';
+@plugin '@tailwindcss/forms';
+@plugin '@tailwindcss/typography';
+
+@theme {
+  --font-display: 'Space Grotesk', sans-serif;
+  --font-body: 'Inter', sans-serif;
+  --font-mono: 'Space Grotesk', monospace;
+  
+  --color-primary: var(--primary);
+  --color-secondary: var(--secondary);
+  --color-surface: var(--surface);
+  --color-surface-container: var(--surface-container);
+  --color-on-surface: var(--on-surface);
+  --color-outline: var(--outline-variant);
+}
+
+:root {
+  /* Light Theme (Crystal) */
+  --surface: #f9f9ff;
+  --surface-container: #e7eeff;
+  --on-surface: #111c2d;
+  --primary: #4648d4;
+  --secondary: #00687a;
+  --outline-variant: rgba(199, 196, 215, 0.5);
+}
+
+html.dark {
+  /* Dark Theme (Obsidian) */
+  --surface: #131313;
+  --surface-container: #201f1f;
+  --on-surface: #e5e2e1;
+  --primary: #c0c1ff;
+  --secondary: #4cd7f6;
+  --outline-variant: rgba(70, 69, 84, 0.5);
+}
+
+html {
+  background-color: var(--surface);
+  color: var(--on-surface);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Custom UI Utilities based on DESIGN.md */
+@utility glass-panel {
+  background: rgba(42, 42, 42, 0.4);
+  backdrop-filter: blur(12px);
+  border: 1px solid var(--outline-variant);
+}
+
+html:not(.dark) .glass-panel {
+  background: rgba(255, 255, 255, 0.7);
+}
+
+@utility input-glow {
+  &:focus {
+    box-shadow: 0 0 0 2px rgba(70, 72, 212, 0.2);
+    border-color: var(--primary);
+    outline: none;
+  }
+}
+
+@utility glow-button {
+  position: relative;
+  overflow: hidden;
+  &::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    box-shadow: 0 0 20px 0px rgba(76, 215, 246, 0);
+    transition: box-shadow 0.3s ease;
+    pointer-events: none;
+  }
+  &:hover::before {
+    box-shadow: 0 0 20px 0px rgba(76, 215, 246, 0.6);
+  }
+}
