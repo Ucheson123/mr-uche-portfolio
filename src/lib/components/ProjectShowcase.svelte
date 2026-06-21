@@ -5,7 +5,7 @@
     import { projects } from '$lib/data/projects';
     import { reveal } from '$lib/actions/reveal';
 
-    const categories = ['All', 'Frontend', 'Interaction', '3D'];
+    const categories = ['All', 'Frontend', 'Interaction'];
     let activeCategory = $state('All');
 
     // Reactive derivation updates instantly when activeCategory changes

@@ -34,29 +34,31 @@ export const projects: Project[] = [
     },
     {
         id: 'p3',
-        title: 'Collins Tech Studio',
-        description: 'Digital brand portal and business showcase featuring responsive adaptive design and fluid touch-friendly interactions.',
-        techStack: ['HTML', 'CSS', 'JavaScript'],
+        title: 'Immersive Developer Portfolio',
+        description: 'A high-performance personal portfolio built to demonstrate advanced frontend architecture and high-fidelity UI design. It features a fully integrated 3D WebGL environment, a custom interactive command palette, and smooth cinematic animations, showcasing my ability to bridge the gap between complex code and beautiful user experiences.',
+        techStack: ['SvelteKit', 'TypeScript', 'Tailwind CSS', 'Three.js'],
         category: 'Interaction',
-        icon: 'hub',
-        link: '#'
+        icon: 'Monitor', 
+        link: 'https://mr-uche-portfolio.vercel.app/',
+        image: '/projects/portfolio.png'
     },
     {
         id: 'p4',
-        title: 'Quantum-UI',
-        description: 'A futuristic design system for WebGL environments, prioritizing zero-latency rendering and cinematic visual fidelity.',
-        techStack: ['Svelte', 'Three.js', 'Tailwind'],
-        category: '3D',
-        icon: 'data_object',
-        link: '#'
+        title: 'Real-Time Data Dashboard',
+        description: 'A high-performance enterprise dashboard built to process and visualize complex data instantly. Featuring dynamic interactive charts and highly organized activity feeds, this project proves my ability to architect scalable applications that help businesses make fast, data-driven decisions.',
+        techStack: ['Vue.js', 'Pinia', 'ECharts', 'TanStack Table'],
+        category: 'Frontend',
+        icon: 'Activity', 
+        link: 'https://real-time-dashboard-sooty.vercel.app/',
+        image: '/projects/dashboard.png'
     },
     {
         id: 'p5',
         title: 'Carefinder',
-        description: 'A websites designed to help users in Nigeria quickly locate medical centers.',
-        techStack: ['Svelte', 'Three.js', 'Tailwind'],
+        description: 'A comprehensive medical locator application built to solve a crucial real-world problem: helping users across Nigeria discover and connect with nearby healthcare facilities instantly. This project highlights my ability to architect robust, full-scale web applications, integrate complex data structures, and prioritize an accessible, user-centric experience.',
+        techStack: ['React', 'TypeScript', 'Tailwind CSS', 'Supabase'],
         category: 'Frontend',
-        icon: 'data_object',
+        icon: 'local_hospital',
         link: 'https://carefinder-lqm4.vercel.app/',
         image: '/projects/carefinder.png'
     }
