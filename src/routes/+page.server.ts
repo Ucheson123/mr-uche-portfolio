@@ -25,7 +25,7 @@ export const actions: Actions = {
             // Send the email via Resend
             const { error: resendError } = await resend.emails.send({
                 from: 'Transmission Node <onboarding@resend.dev>',
-                to: ['hello@ucheesegbue.com'], 
+                to: ['mrucheesegbue@gmail.com'], 
                 subject: `New Payload [${protocol}] from ${name}`,
                 html: `
                     <div style="font-family: monospace; color: #131313;">
