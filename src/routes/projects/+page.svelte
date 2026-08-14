@@ -54,7 +54,7 @@
 						Explore Projects
 						<span class="material-symbols-outlined">arrow_forward</span>
 					</a>
-					<a href="/resume.pdf" target="_blank" class="bg-transparent border border-outline text-on-surface font-mono text-sm px-8 py-4 rounded-lg hover:bg-surface-container hover:border-secondary hover:text-secondary hover:scale-95 transition-all duration-200 flex items-center justify-center gap-2 glass-panel">
+					<a href="/resume/resume.pdf" target="_blank" class="bg-transparent border border-outline text-on-surface font-mono text-sm px-8 py-4 rounded-lg hover:bg-surface-container hover:border-secondary hover:text-secondary hover:scale-95 transition-all duration-200 flex items-center justify-center gap-2 glass-panel">
 						<span class="material-symbols-outlined">download</span>
 						Download Resume
 					</a>
