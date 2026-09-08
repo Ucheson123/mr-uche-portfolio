@@ -5,23 +5,13 @@ export type Project = {
     title: string;
     description: string;
     techStack: string[];
-    category: 'Frontend' | 'Interaction' | '3D';
+    category: 'Frontend' | 'Interaction' | '3D' | 'Fullstack';
     icon: string;
     link: string;
     image?: string;
 };
 
 export const projects: Project[] = [
-    {
-        id: 'p1',
-        title: 'E2EE Messenger',
-        description: 'A fast, highly secure instant messaging application built with user privacy as the top priority. It features end-to-end encryption. This project showcases my ability to build safe, real-time communication tools that protect sensitive user data.',
-        techStack: ['React', 'TypeScript', 'Tailwind', 'Zustand', 'Lucide React', 'Web Crypto API', 'Axios', 'LocalForage (IndexedDB)'],
-        category: 'Frontend',
-        icon: 'stream',
-        link: 'https://hng-stage-4b-e2ee-app.vercel.app/login',
-        image: '/projects/e2ee.png'
-    },
     {
         id: 'p2',
         title: 'Invoice Management Application',
@@ -33,26 +23,6 @@ export const projects: Project[] = [
         image: '/projects/invoice.png'
     },
     {
-        id: 'p3',
-        title: 'Immersive Developer Portfolio',
-        description: 'A high-performance personal portfolio built to demonstrate advanced frontend architecture and high-fidelity UI design. It features a fully integrated 3D WebGL environment, a custom interactive command palette, and smooth cinematic animations, showcasing my ability to bridge the gap between complex code and beautiful user experiences.',
-        techStack: ['SvelteKit', 'TypeScript', 'Tailwind CSS', 'Three.js'],
-        category: 'Interaction',
-        icon: 'Monitor', 
-        link: 'https://mr-uche-portfolio.vercel.app/',
-        image: '/projects/portfolio.png'
-    },
-    {
-        id: 'p4',
-        title: 'Real-Time Data Dashboard',
-        description: 'A high-performance enterprise dashboard built to process and visualize complex data instantly. Featuring dynamic interactive charts and highly organized activity feeds, this project proves my ability to architect scalable applications that help businesses make fast, data-driven decisions.',
-        techStack: ['Vue.js', 'Pinia', 'ECharts', 'TanStack Table'],
-        category: 'Frontend',
-        icon: 'Activity', 
-        link: 'https://real-time-dashboard-sooty.vercel.app/',
-        image: '/projects/dashboard.png'
-    },
-    {
         id: 'p5',
         title: 'Carefinder',
         description: 'A comprehensive medical locator application built to solve a crucial real-world problem: helping users across Nigeria discover and connect with nearby healthcare facilities instantly. This project highlights my ability to architect robust, full-scale web applications, integrate complex data structures, and prioritize an accessible, user-centric experience.',
@@ -61,5 +31,25 @@ export const projects: Project[] = [
         icon: 'local_hospital',
         link: 'https://carefinder-lqm4.vercel.app/',
         image: '/projects/carefinder.png'
+    },
+    {
+        id: 'p6',
+        title: 'PM Gadgets Enterprise',
+        description: 'PM Gadgets is an enterprise management platform for a multi-branch gadget business. It enables managers to monitor sales, revenue, inventory, and branch activity, manage products and stock levels, process payments, transfer products between branches, track orders, manage staff roles, and generate professional receipts for completed sales.',
+        techStack: ['React', 'TypeScript', 'Tailwind CSS', 'Supabase'],
+        category: 'Fullstack',
+        icon: 'no icon',
+        link: 'https://pm-gadgets.vercel.app/',
+        image: '/projects/pm-gadgets.png'
+    },
+    {
+        id: 'p6',
+        title: 'Avid Dental Clinic',
+        description: 'Avid Dental Clinic provides premier dental care in Ikeja, Lagos, focusing on a seamless patient experience. The platform features an intuitive online booking system for instant appointment scheduling, alongside detailed service catalogs covering treatments like implants and whitening. Patients can also explore educational blogs and specialist profiles.',
+        techStack: ['Next.js', 'TypeScript', 'Tailwind CSS', 'Supabase'],
+        category: 'Fullstack',
+        icon: 'no icon',
+        link: 'https://avid-dental-clinic-drab.vercel.app/',
+        image: '/projects/Screenshot 2026-09-08 150330.png'
     }
 ];
